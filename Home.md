@@ -1,6 +1,6 @@
 Welcome to the hello-world wiki!
 
-[I'm a link to Google](www.google.com)
+[I'm a link to Google](https://www.google.com/)
 
 *italics*
 **bold**
