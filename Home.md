@@ -1,6 +1,8 @@
 Welcome to the hello-world wiki!
 
-[page 1]
+[I'm a link]
 
-''italics''
-'''bold'''
+*italics*
+**bold**
+
+#Heading 1
